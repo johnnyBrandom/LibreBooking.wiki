@@ -2,17 +2,17 @@ Welcome to the LibreBooking wiki!
 
 This fork will serve as the foundation for league based event management. The LibreBooking app handles the following functions out of the box:
 *  per event course scheduling
-*  player sign-ups/cancellations
+*  participant sign-ups/cancellations
 *  event notification
 <p>In addition to the basic scheduling features, the new application should include:<br>
 <br>
 *  event host assignments (possibly managed with groups)
 *  host participant check-ins (with fee verification)
-*  user self check-in
+*  participant self check-in
 *  team creation
 *  event scoring
 *  prize money computation
-*  player statistics
+*  participant statistics
 **  win totals
 **  win percentages
 **  player strength
