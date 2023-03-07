@@ -1,11 +1,11 @@
 Welcome to the LibreBooking wiki!
 
-This fork will serve as the foundation for league based event management. The LibreBooking app handles the following functions out of the box:
+<p>This fork will serve as the foundation to extend this application to include athletic league based event management.</p>
+<p>The LibreBooking app handles the following functions out of the box:
 *  per event course scheduling
 *  participant sign-ups/cancellations
-*  event notification
+*  event notification</p>
 <p>In addition to the basic scheduling features, the new application should include:<br>
-<br>
 *  event host assignments (possibly managed with groups)
 *  host participant check-ins (with fee verification)
 *  participant self check-in
@@ -16,6 +16,6 @@ This fork will serve as the foundation for league based event management. The Li
 **  win totals
 **  win percentages
 **  player strength
-**  total earnings
-<br>
-Development of new features should strive to maintain consistency with the LibreBooking main branch such that future project updates there can be easily integrated here and vice versa. To that end, these changes shall be implemented in an extensible manner.
+**  total earnings</p>
+<p>Development of new features should strive to maintain consistency with the LibreBooking main branch such that future project updates there can be easily integrated here and vice versa. To that end, this project shall implement features in an extensible manner.</p>
+<p>An extensible approach can entail adding features specific to use case using a variety of modes. For instance, the current feature set is primarily aimed at a business environment use case. The existing basic features for this case: booking a venue, inviting guests, and tracking event calendars, overlap nicely with many use cases. However, additional features such as offering venue accessories (e.g. a/v equipment, computers, etc.) and reporting tasks consistent with this use case don’t fit particularly well with other cases, for instance sports league scheduling.</p>
