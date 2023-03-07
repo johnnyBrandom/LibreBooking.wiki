@@ -2,7 +2,7 @@ Welcome to the LibreBooking wiki!
 
 <p>This fork will serve as the foundation to extend this application to include athletic league based event management.</p>
 <p>The LibreBooking app handles the following functions out of the box:
-*  per event course scheduling
+*  resource (venue, equipment, etc.) scheduling
 *  participant sign-ups/cancellations
 *  event notification</p>
 <p>In addition to the basic scheduling features, the new application should include:<br>
