@@ -1,4 +1,4 @@
-Welcome to the LibreBooking wiki!
+Welcome to the johnnyBrandom fork of the LibreBooking project!
 
 <p>This fork will serve as the foundation to extend this application to include athletic league based event management.</p>
 <p>The LibreBooking app handles the following functions out of the box:
@@ -20,3 +20,4 @@ Welcome to the LibreBooking wiki!
 <p>Development of new features should strive to maintain consistency with the LibreBooking main branch such that future project updates there can be easily integrated here and vice versa. To that end, this project shall implement features in an extensible manner.</p>
 <p>An extensible approach can entail adding features specific to use case using a variety of modes. For instance, the current feature set is primarily aimed at a business environment use case. The existing basic features for this case: booking a venue, inviting guests, and tracking event calendars, overlap nicely with many use cases. However, other features such as offering venue accessories (e.g. a/v equipment, computers, etc.) and reporting tasks consistent with this use case don’t fit particularly well with some cases, for instance sports league scheduling.</p>
 <p>The initial approach for extending the current feature set to accommodate the new features will be through the use of setting the application personality (or mode) in '''config.php'''.</p>
+=Design Considerations=
