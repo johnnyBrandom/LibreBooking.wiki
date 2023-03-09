@@ -1,4 +1,4 @@
-Welcome to the johnnyBrandom fork of the LibreBooking project!
+=Goals of the johnnyBrandom/LibreBooking Project Fork=
 
 <p>This fork will serve as the foundation to extend this application to include athletic league based event management.</p>
 <p>The LibreBooking app handles the following functions out of the box:
@@ -29,7 +29,17 @@ Welcome to the johnnyBrandom fork of the LibreBooking project!
 *attendance tracking in addition to registration
 *metrics - event versus resource.</p>
 ==Concurrent Resource Scheduling==
-In most cases, allowing concurrent resource scheduling is undesirable and, by default, LibreBooking prevents this. However, in some cases concurrency is needed. For instance in the case of scheduling for golf league play, where an event may last 4 or more hours but does not necessarily block a second event from being scheduled concurrently at that venue, we will want to allow for this case.
+<p>In most cases, allowing concurrent resource scheduling is undesirable and, by default, LibreBooking prevents this. However, in some cases concurrency is needed. For instance in the case of scheduling for golf league play, where an event may last 4 or more hours but does not necessarily block a second event from being scheduled concurrently at that venue, we will want to allow for this case.</p>
 ==Waiting Lists==
-As designed, LibreBooking has a waiting list feature to accommodate booked resource cancellations. This feature will rarely if ever be needed in an event based model; however, in league events where player cancellations are common, a participant wait list is desirable. In addition, this feature can also be useful in the resource model so this is a clear example where extending the existing model is needed.
+<p>As designed, LibreBooking has a waiting list feature to accommodate booked resource cancellations. This feature will rarely if ever be needed in an event based model; however, in league events where player cancellations are common, a participant wait list is desirable. In addition, this feature can also be useful in the resource model so this is a clear example where extending the existing model is needed.</p>
 ==Event Fees==
+<p>As forked, the LibreBooking database model contains several tables related to payments including:
+*payment_configuration
+*payment_gateway_settings
+*payment_transaction_log
+*refund_transaction_log
+*credit_log
+The indexes from these tables include user_id and invoice_number, however, it's not clear how these tables are being used.</p>
+<p>For league based events with prize pools, extending the application to track a per event entry fee assessed to each participant and possibly including partial payment tracking is desirable.</p>
+==Attendance Tracking==
+<p>LibreBooking supports both a guest invitation list that allow invited users to self-register for scheduled events as well as administrator assigned registrations for events. These both populate the event "participant" list. However, there is no mechanism to track actual event attendance.</p>
