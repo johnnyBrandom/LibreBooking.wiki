@@ -42,4 +42,6 @@
 The indexes from these tables include user_id and invoice_number, however, it's not clear how these tables are being used.</p>
 <p>For league based events with prize pools, extending the application to track a per event entry fee assessed to each participant and possibly including partial payment tracking is desirable.</p>
 ==Attendance Tracking==
-<p>LibreBooking supports both a guest invitation list that allow invited users to self-register for scheduled events as well as administrator assigned registrations for events. These both populate the event "participant" list. However, there is no mechanism to track actual event attendance.</p>
+<p>LibreBooking supports both a guest invitation list that allow invited users to self-register for scheduled events as well as administrator assigned registrations for events. These both populate the event "participant" list. However, there is no mechanism to track actual event attendance. Attendance tracking is important for event metrics, fee collection, and prize pool computation.</p>
+==Metrics==
+<p>LibreBooking supports metrics primarily to track resource use. For event centric models, we'd prefer to capture metrics about the event and participants.</p>
