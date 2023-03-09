@@ -31,7 +31,7 @@
 ==Concurrent Resource Scheduling==
 <p>In most cases, allowing concurrent resource scheduling is undesirable and, by default, LibreBooking prevents this. However, in some cases concurrency is needed. For instance in the case of scheduling for golf league play, where an event may last 4 or more hours but does not necessarily block a second event from being scheduled concurrently at that venue, we will want to allow for this case.</p>
 ==Waiting Lists==
-<p>As designed, LibreBooking has a waiting list feature to accommodate booked resource cancellations. This feature will rarely if ever be needed in an event based model; however, in league events where player cancellations are common, a participant wait list is desirable. In addition, this feature can also be useful in the resource model so this is a clear example where extending the existing model is needed.</p>
+<p>As designed, LibreBooking has a waiting list feature to accommodate booked resource cancellations. This feature will rarely if ever be needed in an event based model; however, in league events where participant cancellations are common, a participant wait list is desirable. In addition, this feature can also be useful in the resource model so this is a clear example where extending the existing model is needed.</p>
 ==Event Fees==
 <p>As forked, the LibreBooking database model contains several tables related to payments including:
 *payment_configuration
