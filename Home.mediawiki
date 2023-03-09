@@ -22,4 +22,9 @@ Welcome to the johnnyBrandom fork of the LibreBooking project!
 <p>The initial approach for extending the current feature set to accommodate the new features will be through the use of setting the application personality (or mode) in '''config.php'''.</p>
 =Design Considerations=
 <p>When designing a scheduling service, it is useful to work from a model of the service. There are at least two, and likely more, possible models to use for scheduling. One model might adopt a resource centric approach where the things being scheduled come from a limited set of shared resources. An example of this model is the organization with a fixed set of shared conference rooms. A second model might come from an event centric approach where the things being scheduled are events that may or may not require resources and where resource can be acquired from outside a limited shared set (i.e. not managed by a central authority). An example of this model is touring musicians who need to schedule concerts at a variety of venues during a tour.</p>
-<p>As forked, the LibreBooking application follows the resource centric model. While perhaps not an ideal model to use for scheduling sports league events, it may be possible to adapt a resource centric model for our purpose. The next sections will explore the challenges that might arise in this attempt.</p>
+<p>As forked, the LibreBooking application follows the resource centric model. While perhaps not an ideal model to use for scheduling sports league events, it may be possible to adapt a resource centric model for our purpose. The next sections will explore the challenges that might arise in this attempt, including but not limited to the following:
+*concurrent resource scheduling
+*waiting lists - event participation versus resource availability
+*event fees
+*attendance tracking in addition to registration
+*metrics - event versus resource.</p>
