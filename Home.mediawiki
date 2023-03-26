@@ -95,3 +95,8 @@ It is desired to extend this basic feature set to handle the following features 
 * check-in and score recording options to allow participants to check-in on-line and record team score on day of events (possibly cart assignment).
 * participant metrics based on team score (e.g. 1st = 8 pts, 2nd = 4 pts, 3rd = 2pts, 4th = 0 pts, 5th = -1 pts, 6th = -2 pts, 7th = -3  pts, ...)
 * report generation for player rankings.
+Strategy for implementing MVP. Initial extensions should strive to first enhance existing model s.t. these may be contributed back to LibreBooing main:
+* Add reporting feature to generate participant list for an event.
+* Implement waiting list for an event.
+* Implement check-in for attendance.
+* Add reporting feature to generate list of attended events for user.
