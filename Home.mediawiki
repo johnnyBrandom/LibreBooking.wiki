@@ -80,7 +80,18 @@ With these extensions, consider the following interactions:
 * Teams may span one or more events.
 * Events will be scored for results.
 * Teams and users will accrue points based on results.
-* Seasons will consist of one or more events.
+* Seasons are defined by (part of) a league and will consist of one or more events.
 * Reports should support collecting metrics across users, teams, leagues, seasons.
 * Reports should support collecting metrics on venues, game type, etc.
 These begin to capture a much more complex set of interactions for a model. Defining and refining database tables to support these interactions requires consideration.
+===MVP===
+LibreBooking currently supports scheduling events and allowing participants to register for events. It also supports announcements (e.g. notices of upcoming events) to a email list. It may possibly support email to group of participants registered for an event.
+It is desired to extend this basic feature set to handle the following features at a minimum:
+* event waiting lists where users may register for an event beyond the stated capacity and where the app will fill withdrawals on a first come first served basis from the wait list.
+* programmatic (random) team assignments for golf scrambles with ability to redraw, if needed, only after player cancellation(s).
+* programmatic tee assignments for scramble teams with ability to manually edit.
+* programmatic computation of prize money totals and pay structure.
+* report suitable for printing of draw sheet (teams and tee assignments) with check boxes for player arrival and entry payment and prize payout structure with score to par placeholders. Possibly team strength calculations.
+* check-in and score recording options to allow participants to check-in on-line and record team score on day of events (possibly cart assignment).
+* participant metrics based on team score (e.g. 1st = 8 pts, 2nd = 4 pts, 3rd = 2pts, 4th = 0 pts, 5th = -1 pts, 6th = -2 pts, 7th = -3  pts, ...)
+* report generation for player rankings.
