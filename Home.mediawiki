@@ -53,6 +53,7 @@ The existing model contains the following fundamental features:
 * Resources
 * Schedules
 * Reservations
+* Reports
 Each of these will also be useful in a model of a golf league; however, there are other features that will improve this model such as:
 * Golf Course (venue or resource in current model)
 * Leagues
@@ -64,6 +65,7 @@ Each of these will also be useful in a model of a golf league; however, there ar
 * Event Results
 * Event Type (e.g. scrambles, stroke play, etc.)
 * Event Scoring Style
+* Metrics
 With these extensions, consider the following interactions:
 * Users may be members of zero, one, or multiple more leagues
 * Users may be member of zero, one, or multiple clubs
@@ -71,5 +73,11 @@ With these extensions, consider the following interactions:
 * Leagues will span one or more seasons.
 * Leagues will sponsor events.
 * Events will host teams and or users.
+* Teams will consist of users with a defined minimum and maximum per league.
 * Teams may span one or more events.
+* Events will be scored for results.
+* Teams and users will accrue points based on results.
 * Seasons will consist of one or more events.
+* Reports should support collecting metrics across users, teams, leagues, seasons.
+* Reports should support collecting metrics on venues, game type, etc.
+These begin to capture a much more complex set of interactions for a model. Defining and refining database tables to support these interactions requires consideration.
