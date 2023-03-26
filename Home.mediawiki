@@ -73,6 +73,9 @@ With these extensions, consider the following interactions:
 * Leagues will span one or more seasons.
 * Leagues will sponsor events.
 * Events will host teams and or users.
+* Participation in events, leagues, clubs may be restricted or open.
+* Leagues will consist of members_of_league.
+* Clubs will consist of members_of_club.
 * Teams will consist of users with a defined minimum and maximum per league.
 * Teams may span one or more events.
 * Events will be scored for results.
